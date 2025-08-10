@@ -21,6 +21,7 @@ require_relative "rules"
 require_relative "client_state"
 require_relative "server"
 require_relative "server_core"
+require_relative "image_server"
 
 # state encodings:
 # [:connecting]
@@ -88,3 +89,5 @@ Server.new(
   logger: logger
 ).run
 logger.close
+
+# start_image_server(host: "0.0.0.0", port: 4000, logger: logger)

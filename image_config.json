@@ -1,0 +1,17 @@
+{
+  "absolution": {
+    "Front": ["Static Sprites (5ta)/Front", "Static Sprites (4ta)/Front"],
+    "Back": ["Static Sprites (5ta)/Back", "Static Sprites (4ta)/Back"],
+    "Icons": ["Static Sprites (5ta)/Icons", "Static Sprites (4ta)/Icons"]
+  },
+  "obelisk": {
+    "Front": ["Static Sprites (5ta)/Front", "Static Sprites (4ta)/Front"],
+    "Back": ["Static Sprites (5ta)/Back", "Static Sprites (4ta)/Back"],
+    "Icons": ["Static Sprites (5ta)/Icons", "Static Sprites (4ta)/Icons"]
+  },
+  "default": {
+    "Front": ["Two Frames Sprites/Front"],
+    "Back": ["Two Frames Sprites/Back"],
+    "Icons": ["Two Frames Sprites/Icons"]
+  }
+}

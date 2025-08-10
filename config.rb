@@ -1,6 +1,9 @@
 HOST = "127.0.0.1"
-# PORT = 3000
-PORT = 9999
+PORT = 3000
+IMAGES_PORT = 4000
+
+# HOST = '0.0.0.0'
+# PORT = 9999
 PBS_DIR = "./PBS"
 LOG_DIR = "."
 RULES_DIR = "./OnlinePresets"
@@ -24,4 +27,4 @@ FOCUS_INSTALLED = false
 
 # Take some Validations
 FORM_VALIDATION = false
-SUFFIXES = ["absolution"]
+SUFFIXES = %w[absolution monarch]
