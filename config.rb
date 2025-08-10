@@ -1,0 +1,27 @@
+HOST = "127.0.0.1"
+PORT = 3000
+# PORT = 9999
+PBS_DIR = "./PBS"
+LOG_DIR = "."
+RULES_DIR = "./OnlinePresets"
+RULES_REFRESH_RATE = 60 # server loop iterations ~ seconds
+
+POKEMON_MAX_NAME_SIZE = 10
+PLAYER_MAX_NAME_SIZE = 10
+MAXIMUM_LEVEL = 100
+IV_STAT_LIMIT = 31
+EV_LIMIT = 510
+EV_STAT_LIMIT = 252
+SKETCH_MOVE_IDS = ["SKETCH"]
+
+# Plugin toggles
+ESSENTIALS_DELUXE_INSTALLED = false
+MUI_MEMENTOS_INSTALLED = false
+ZUD_DYNAMAX_INSTALLED = false
+PLA_INSTALLED = false
+TERA_INSTALLED = false
+FOCUS_INSTALLED = false
+
+# Take some Validations
+FORM_VALIDATION = false
+SUFFIXES = ["absolution"]
