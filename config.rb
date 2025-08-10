@@ -1,6 +1,6 @@
 HOST = "127.0.0.1"
-PORT = 3000
-# PORT = 9999
+# PORT = 3000
+PORT = 9999
 PBS_DIR = "./PBS"
 LOG_DIR = "."
 RULES_DIR = "./OnlinePresets"
