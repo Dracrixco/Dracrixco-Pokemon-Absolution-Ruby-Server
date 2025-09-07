@@ -1,6 +1,5 @@
 HOST = "127.0.0.1"
 PORT = 3000
-IMAGES_PORT = 4000
 
 # HOST = '0.0.0.0'
 # PORT = 9999

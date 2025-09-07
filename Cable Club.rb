@@ -1,4 +1,4 @@
-#!/usr/bin/env ruby
+
 # frozen_string_literal: true
 
 # Cable Club server (Ruby port of v20/v21 Python server)
@@ -21,7 +21,6 @@ require_relative "rules"
 require_relative "client_state"
 require_relative "server"
 require_relative "server_core"
-require_relative "image_server"
 
 # state encodings:
 # [:connecting]
