@@ -1,3 +1,4 @@
+
 # ---- Party validator ----
 class PartyValidator
   def initialize(pbs_dir, logger:, suffixes: [])

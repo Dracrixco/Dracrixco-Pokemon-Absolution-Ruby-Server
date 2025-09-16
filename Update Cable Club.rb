@@ -180,6 +180,21 @@ end
 ########################################
 #   MAIN: Generate Server PBS Logic    #
 ########################################
+# Borra todos los archivos de ./PBS excepto los que contienen 'moves', 'abilities' o 'items' en su nombre
+def self.clean_pbs_except_moves_abilities_items
+  require 'fileutils'
+  pbs_dir = File.expand_path('./PBS', __dir__)
+  Dir.glob(File.join(pbs_dir, '*.txt')).each do |file|
+    fname = File.basename(file)
+    unless fname.include?('moves') || fname.include?('abilities') || fname.include?('items')
+      FileUtils.rm_f(file)
+    end
+  end
+end
+
+########################################
+#   MAIN: Generate Server PBS Logic    #
+########################################
 
 def generate_server_pokemon_pbs(
   mode,
@@ -379,6 +394,7 @@ end
 ########################################
 
 if __FILE__ == $PROGRAM_NAME
+  clean_pbs_except_moves_abilities_items
   generate_server_pokemon_pbs(
     MODE,
     INPUT_FILES,

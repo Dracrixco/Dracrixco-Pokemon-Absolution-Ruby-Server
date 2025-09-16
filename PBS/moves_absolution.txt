@@ -227,10 +227,9 @@ Power = 50
 Accuracy = 100
 TotalPP = 15
 Target = NearOther
-FunctionCode = MoreDamageOnDarkAndGhostHater
+FunctionCode = MoreDamageOnDark
 Flags = CanProtect,CanMirrorMove,Contact,Slicing
-Description = Deals double damage if the user in a dark area or have <b>Dark Hater</b>.
-PasiveDescription = The user get <b>Ghost Hater</b> when entering combat.
+Description = Deals double damage if the user is in a dark area or have <b>Dark Hater</b>.
 #-------------------------------
 [TRIFORCE]
 Name = Triforce
@@ -348,3 +347,38 @@ Target = NearOther
 FunctionCode = PriorityOnHailSwitchOutUser
 Flags = CanProtect,CanMirrorMove
 Description = After making the attack, the user switch place with a party member. If the user is in hailstorm, this move always go first.
+#-------------------------------
+[WEIRDPUNCH]
+Name = Weird Punch
+Type = PSYCHIC
+Category = Physical
+Power = 50
+Accuracy = 100
+TotalPP = 15
+Target = NearOther
+FunctionCode = DoubleDamageInTrickRoom
+Flags = CanProtect,CanMirrorMove,Contact,Punching
+Description = Deals double damage while Trick Room is active.
+#-------------------------------
+[ACCELBURST]
+Name = Accel Burst
+Type = PSYCHIC
+Category = Status
+Accuracy = 100
+TotalPP = 20
+Target = NearOther
+FunctionCode = RaiseTargetSpeed2
+Description = Sharply boosts the target's Speed by 2 stages.
+#-------------------------------
+[AQUAAXE]
+Name = Aqua Axe
+Type = WATER
+Category = Physical
+Power = 90
+Accuracy = 95
+TotalPP = 15
+Target = NearOther
+FunctionCode = ConfuseTarget
+Flags = Contact,CanProtect,CanMirrorMove,Slicing
+EffectChance = 75
+Description = The user swings its aqua axe at the target. Can confuses the target if it hits.

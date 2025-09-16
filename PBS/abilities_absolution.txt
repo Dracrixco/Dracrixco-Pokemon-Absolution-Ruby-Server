@@ -39,3 +39,15 @@ Description = Upon entering the battle, the Pokémon summons a tailwind that boo
 [ICEKING]
 Name = Ice King
 Description = Apply Ice Weakness to all battlers when enter the battle. Just one time per battle.
+#-------------------------------
+[INEEDAHERO]
+Name = I Need A Hero
+Description = The user get Dark Hater when entering combat.
+#-------------------------------
+[INSECTIVOROUSPLANT]
+Name = Insectivorous Plant
+Description = Get Bug Hater and Bug Immunity when entering a battle.
+#-------------------------------
+[RAINCUTTER]
+Name = Rain Cutter
+Description = Powers up the user's slicing and cutting moves while Rain is active.

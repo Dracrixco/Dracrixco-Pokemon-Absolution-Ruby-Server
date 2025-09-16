@@ -23,6 +23,20 @@ Pocket = 9
 Price = 100
 Description = It is an empty bottle, a soulless shell, value = nil. It contains no water, juice or even the resentment of a forgotten soda. It's basically... bottled air with style.
 #-------------------------------
+[POKEBALLBASE]
+Name = Poké Ball Base
+NamePlural = Poké Balls Base
+Pocket = 9
+Price = 100
+Description = A base component used to craft various types of Poké Balls.
+#-------------------------------
+[FUSEDSHADOWFRAGMENT]
+Name = Fused Shadow Fragment
+NamePlural = Fused Shadow Fragments
+Pocket = 9
+Price = 100
+Description = A cold, whispering shard of shadow that pulses with faint, ancient power. Rumored to be a remnant of a broken relic, it unnerves those who hold it.
+#-------------------------------
 [SKITTY_HAIR]
 Name = Skitty Hair
 NamePlural = Skitty Hair
@@ -131,6 +145,30 @@ Price = 2500
 Flags = KeyItem,Outfit
 Description = An elegant outfit for the virtual diva Megurine Luka. Perfect for singing your heart out and looking fabulous!
 #-------------------------------
+[MEGAMAN_OUTFIT]
+Name = Mega Man Outfit
+NamePlural = Mega Man Outfits
+Pocket = 10
+Price = 3000
+Flags = KeyItem,Outfit
+Description = A high-tech blue combat suit inspired by Mega Man. Ideal for charging into battles and blasting through obstacles!
+#-------------------------------
+[SHANTAE_OUTFIT]
+Name = Shantae Outfit
+NamePlural = Shantae Outfits
+Pocket = 10
+Price = 3000
+Flags = KeyItem,Outfit
+Description = A vibrant outfit inspired by the half-genie hero Shantae. Perfect for dancing, hair-whip attacks and adventuring through exotic islands!
+#-------------------------------
+[SABER_OUTFIT]
+Name = Saber Outfit
+NamePlural = Saber Outfits
+Pocket = 10
+Price = 3000
+Flags = KeyItem,Outfit
+Description = A noble outfit inspired by Saber, the legendary Servant from the Fate series. Perfect for wielding the holy sword Excalibur and embarking on quests!
+#-------------------------------
 [PAJAMA_OUTFIT_MALE]
 Name = Pajama Outfit Male
 NamePlural = Pajama Outfits Male
@@ -199,10 +237,26 @@ Description = A pair of thick gloves that provide excellent protection.
 [SHINYPOTION]
 Name = Shiny Potion
 NamePlural = Shiny Potions
-Pocket = 1
+Pocket = 2
 Price = 95000
 FieldUse = OnPokemon
 Description = A special potion that makes the Pokemon shiny.
+#-------------------------------
+[OBEDIENCECANDY]
+Name = Obedience Candy
+NamePlural = Obedience Candys
+Pocket = 2
+Price = 95000
+FieldUse = OnPokemon
+Description = A candy that makes a Pokémon completely obedient to its trainer, regardless of level.
+#-------------------------------
+[DISOBEDIENCECANDY]
+Name = Rebellion Candy
+NamePlural = Rebellion Candys
+Pocket = 2
+Price = 50000
+FieldUse = OnPokemon
+Description = A candy that makes a Pokémon rebellious and likely to ignore commands in battle.
 #-------------------------------
 [LOVEPOTION]
 Name = Love Potion
@@ -288,38 +342,6 @@ NamePlural = Green Tumblestones
 Pocket = 9
 Price = 200
 Description = A Tumblestone with a green color, the best color.
-#-------------------------------
-[MEDICINE_RECIPE]
-Name = Medicine Recipe
-NamePlural = Medicine Recipes
-Pocket = 8
-Price = 1000
-Flags = KeyItem
-Description = A recipe for creating various medicinal items.
-#-------------------------------
-[POKEBALLS_RECIPE_1]
-Name = Poké Balls Recipe
-NamePlural = Poké Balls Recipe
-Pocket = 8
-Price = 1000
-Flags = KeyItem
-Description = A recipe for creating various types of Poké Balls.
-#-------------------------------
-[POKEBALLS_RECIPE_2]
-Name = Poké Ball Recipe
-NamePlural = Poké Balls Recipe
-Pocket = 8
-Price = 1000
-Flags = KeyItem
-Description = A recipe for creating various types of specific Poké Ball.
-#-------------------------------
-[POKEBALLS_RECIPE_3]
-Name = Poké Ball Recipe
-NamePlural = Poké Balls Recipe
-Pocket = 8
-Price = 1000
-Flags = KeyItem
-Description = A recipe for creating various types of very specific Poké Ball.
 #-------------------------------
 [SCISSORS]
 Name = Scissors
@@ -440,6 +462,16 @@ Price = 15000
 Flags = Fling_30
 Description = An item to be held by a Pokémon. The holder's HP is gradually restored during battle on Mud Sport effect.
 #-------------------------------
+[DARK_SCYTHE]
+Name = Dark Scythe
+NamePlural = Dark Scythes
+Pocket = 1
+Price = 15000
+SellPrice = 500
+BattleUse = OnFoe
+Flags = Fling_30
+Description = If an opponent's HP falls to 10% or less after the user do a move, the holder instantly executes that opponent.
+#-------------------------------
 [MUDBALL]
 Name = MUD Ball
 NamePlural = MUD Balls
@@ -457,3 +489,21 @@ Price = 3000
 SellPrice = 5500
 Flags = Fling_30
 Description = Apply Ice Weakness to all battlers when enter the battle. Just one time per battle.
+#-------------------------------
+[TWILIGHTCROWN]
+Name = Twilight Crown
+NamePlural = Twilight Crowns
+Pocket = 1
+Price = 15000
+SellPrice = 7500
+Flags = Fling_30
+Description = An item to be held by a Pokémon. Applies Trick Room for 3 turns when entering battle.
+#-------------------------------
+[MASTERSWORD]
+Name = Master Sword
+NamePlural = Master Swords
+Pocket = 1
+Price = 3000
+SellPrice = 500
+Flags = Fling_30
+Description = Slightly increases the damage of cutting moves. The effect is bigger if the holder's species is Growrage or Twylican.
